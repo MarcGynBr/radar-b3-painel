@@ -1,7 +1,7 @@
 {
   "source": "B3_COTAHIST_ajustado_quantidade_mais_brapi",
-  "collected_at_utc": "2026-12-03T22:08:42.641794+00:00",
-  "generated_at_utc": "2026-12-03T22:08:50.757506+00:00",
+  "collected_at_utc": "2026-12-04T11:33:29.839372+00:00",
+  "generated_at_utc": "2026-12-04T11:33:35.631658+00:00",
   "method": "close sem ajuste; MM simples; RSI Wilder; MACD EMA 12/26/9; volume relativo vs 20 pregões anteriores",
   "assets": {
     "PETR4": {
@@ -29,7 +29,9 @@
         "RSI fora da faixa de pontuação (+0)",
         "Volume relativo abaixo de 1 ou indisponível (+0)"
       ],
-      "warnings": [],
+      "warnings": [
+        "Candle do último pregão esperado, embora a coleta tenha ocorrido em outra data."
+      ],
       "macd": {
         "line": -2.3059172449378096,
         "signal": -2.4318675756814,
@@ -61,7 +63,9 @@
         "RSI fora da faixa de pontuação (+0)",
         "Volume relativo abaixo de 1 ou indisponível (+0)"
       ],
-      "warnings": [],
+      "warnings": [
+        "Candle do último pregão esperado, embora a coleta tenha ocorrido em outra data."
+      ],
       "macd": {
         "line": -2.130647905594273,
         "signal": -2.191512026532167,
@@ -72,14 +76,14 @@
       "ticker": "BOVA11",
       "last_candle_date": "2026-12-03",
       "candle_count": 1725,
-      "close": 168.17,
-      "mm20": 167.972,
-      "mm50": 180.45780000000002,
-      "mm200": 177.43669999999995,
-      "rsi14": 44.19392067733381,
-      "volume": 3178952,
+      "close": 168.36,
+      "mm20": 167.9815,
+      "mm50": 180.46160000000003,
+      "mm200": 177.43764999999996,
+      "rsi14": 44.42792976480432,
+      "volume": 3300137,
       "volume_average_previous_20": 4400126.85,
-      "volume_relative": 0.7224682624774784,
+      "volume_relative": 0.7500095139302633,
       "recent_support_reference": 161.48,
       "recent_resistance_reference": 180.45,
       "data_fresh_for_collection_day": true,
@@ -93,11 +97,13 @@
         "RSI entre 40 e 50 (+1)",
         "Volume relativo abaixo de 1 ou indisponível (+0)"
       ],
-      "warnings": [],
+      "warnings": [
+        "Candle do último pregão esperado, embora a coleta tenha ocorrido em outra data."
+      ],
       "macd": {
-        "line": -2.1836896048938854,
-        "signal": -3.4838576544477675,
-        "histogram": 1.300168049553882
+        "line": -2.1685329097371664,
+        "signal": -3.4808263154164236,
+        "histogram": 1.3122934056792572
       }
     },
     "ITUB4": {
@@ -125,7 +131,9 @@
         "RSI entre 40 e 50 (+1)",
         "Volume relativo abaixo de 1 ou indisponível (+0)"
       ],
-      "warnings": [],
+      "warnings": [
+        "Candle do último pregão esperado, embora a coleta tenha ocorrido em outra data."
+      ],
       "macd": {
         "line": -0.35576881358998946,
         "signal": -0.5762019798914088,
@@ -157,7 +165,9 @@
         "RSI entre 40 e 50 (+1)",
         "Volume relativo abaixo de 1 ou indisponível (+0)"
       ],
-      "warnings": [],
+      "warnings": [
+        "Candle do último pregão esperado, embora a coleta tenha ocorrido em outra data."
+      ],
       "macd": {
         "line": -0.8217993939575088,
         "signal": -1.2143285803485782,
@@ -189,7 +199,9 @@
         "RSI entre 40 e 50 (+1)",
         "Volume relativo abaixo de 1 ou indisponível (+0)"
       ],
-      "warnings": [],
+      "warnings": [
+        "Candle do último pregão esperado, embora a coleta tenha ocorrido em outra data."
+      ],
       "macd": {
         "line": -0.4134806717300137,
         "signal": -0.6666536283238147,
