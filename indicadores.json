@@ -1,244 +1,189 @@
 {
   "source": "B3_COTAHIST_ajustado_quantidade_mais_brapi",
-  "collected_at_utc": "2026-12-12T12:20:41.122507+00:00",
-  "generated_at_utc": "2026-12-12T12:20:46.832706+00:00",
+  "collected_at_utc": "2026-12-15T16:51:02.213111+00:00",
+  "generated_at_utc": "2026-12-15T16:51:08.517767+00:00",
   "method": "close sem ajuste; MM simples; RSI Wilder; MACD EMA 12/26/9; volume relativo vs 20 pregões anteriores",
   "assets": {
     "PETR4": {
       "ticker": "PETR4",
-      "last_candle_date": "2026-12-11",
-      "candle_count": 1731,
-      "close": 39.79,
-      "mm20": 42.07199999999999,
-      "mm50": 48.4116,
-      "mm200": 45.1418,
-      "rsi14": 32.19337558334898,
-      "volume": 85894900,
-      "volume_average_previous_20": 44205320.0,
-      "volume_relative": 1.9430896552722614,
-      "recent_support_reference": 40.22,
-      "recent_resistance_reference": 45.44,
-      "data_fresh_for_collection_day": true,
-      "expected_session_date": "2026-12-11",
-      "classification": "SEM_CONFIRMACAO",
-      "technical_score": 4,
+      "last_candle_date": "2026-12-15",
+      "candle_count": 1733,
+      "close": 39.25,
+      "mm20": 41.54599999999999,
+      "mm50": 48.009800000000006,
+      "mm200": 45.1399,
+      "rsi14": 30.58045370565634,
+      "volume": 38459700,
+      "volume_average_previous_20": 47967190.0,
+      "volume_relative": 0.8017918081088344,
+      "recent_support_reference": 39.46,
+      "recent_resistance_reference": 44.87,
+      "data_fresh_for_collection_day": false,
+      "expected_session_date": "2026-12-14",
+      "classification": "NAO_CLASSIFICAR",
+      "technical_score": null,
       "technical_reasons": [
-        "Preço abaixo ou igual à MM20 (+0)",
-        "MM20 abaixo ou igual à MM50 (+0)",
-        "Histograma MACD positivo (+2)",
-        "RSI fora da faixa de pontuação (+0)",
-        "Volume relativo >= 1 (+2)"
+        "Dados não validados: ranking bloqueado"
       ],
       "warnings": [
-        "Candle do último pregão esperado, embora a coleta tenha ocorrido em outra data."
+        "Último candle: 2026-12-15; pregão esperado: 2026-12-14. Não classificar sem conferir atualização."
       ],
       "macd": {
-        "line": -1.8985653016481336,
-        "signal": -2.0906570252768257,
-        "histogram": 0.1920917236286921
+        "line": -1.9369105547058965,
+        "signal": -2.03242796085597,
+        "histogram": 0.09551740615007365
       }
     },
     "VALE3": {
       "ticker": "VALE3",
-      "last_candle_date": "2026-12-11",
-      "candle_count": 1731,
-      "close": 57.99,
-      "mm20": 58.3495,
-      "mm50": 62.6104,
-      "mm200": 74.92969999999998,
-      "rsi14": 42.326876012934065,
-      "volume": 21075100,
-      "volume_average_previous_20": 22337800.0,
-      "volume_relative": 0.9434724995299447,
+      "last_candle_date": "2026-12-15",
+      "candle_count": 1733,
+      "close": 55.62,
+      "mm20": 57.69449999999999,
+      "mm50": 62.02819999999999,
+      "mm200": 74.58929999999998,
+      "rsi14": 35.345403896192536,
+      "volume": 6761800,
+      "volume_average_previous_20": 23044330.0,
+      "volume_relative": 0.2934257580932056,
       "recent_support_reference": 54.61,
-      "recent_resistance_reference": 64.24,
-      "data_fresh_for_collection_day": true,
-      "expected_session_date": "2026-12-11",
-      "classification": "SEM_CONFIRMACAO",
-      "technical_score": 3,
+      "recent_resistance_reference": 61.35,
+      "data_fresh_for_collection_day": false,
+      "expected_session_date": "2026-12-14",
+      "classification": "NAO_CLASSIFICAR",
+      "technical_score": null,
       "technical_reasons": [
-        "Preço abaixo ou igual à MM20 (+0)",
-        "MM20 abaixo ou igual à MM50 (+0)",
-        "Histograma MACD positivo (+2)",
-        "RSI entre 40 e 50 (+1)",
-        "Volume relativo abaixo de 1 ou indisponível (+0)"
+        "Dados não validados: ranking bloqueado"
       ],
       "warnings": [
-        "Candle do último pregão esperado, embora a coleta tenha ocorrido em outra data."
+        "Último candle: 2026-12-15; pregão esperado: 2026-12-14. Não classificar sem conferir atualização."
       ],
       "macd": {
-        "line": -1.4315294610054679,
-        "signal": -1.7548170613906922,
-        "histogram": 0.3232876003852243
+        "line": -1.596731497276295,
+        "signal": -1.6888712399209893,
+        "histogram": 0.09213974264469438
       }
     },
     "BOVA11": {
       "ticker": "BOVA11",
-      "last_candle_date": "2026-12-11",
-      "candle_count": 1731,
-      "close": 162.67,
-      "mm20": 167.24500000000003,
-      "mm50": 178.47000000000003,
-      "mm200": 176.83994999999996,
-      "rsi14": 37.394133264139384,
-      "volume": 3762168,
-      "volume_average_previous_20": 4777994.6,
-      "volume_relative": 0.7873947785541658,
-      "recent_support_reference": 161.48,
+      "last_candle_date": "2026-12-15",
+      "candle_count": 1733,
+      "close": 161.12,
+      "mm20": 166.56300000000005,
+      "mm50": 177.5526,
+      "mm200": 176.57899999999998,
+      "rsi14": 35.331219462356486,
+      "volume": 2384942,
+      "volume_average_previous_20": 4983265.5,
+      "volume_relative": 0.4785901935186877,
+      "recent_support_reference": 160.87,
       "recent_resistance_reference": 180.45,
-      "data_fresh_for_collection_day": true,
-      "expected_session_date": "2026-12-11",
-      "classification": "SEM_CONFIRMACAO",
-      "technical_score": 0,
+      "data_fresh_for_collection_day": false,
+      "expected_session_date": "2026-12-14",
+      "classification": "NAO_CLASSIFICAR",
+      "technical_score": null,
       "technical_reasons": [
-        "Preço abaixo ou igual à MM20 (+0)",
-        "MM20 abaixo ou igual à MM50 (+0)",
-        "Histograma MACD não positivo (+0)",
-        "RSI fora da faixa de pontuação (+0)",
-        "Volume relativo abaixo de 1 ou indisponível (+0)"
+        "Dados não validados: ranking bloqueado"
       ],
       "warnings": [
-        "Candle do último pregão esperado, embora a coleta tenha ocorrido em outra data."
+        "Último candle: 2026-12-15; pregão esperado: 2026-12-14. Não classificar sem conferir atualização."
       ],
       "macd": {
-        "line": -2.7987165057121786,
-        "signal": -2.77586833385383,
-        "histogram": -0.022848171858348643
+        "line": -3.1344248206790724,
+        "signal": -2.8816889681892004,
+        "histogram": -0.25273585248987196
       }
     },
     "ITUB4": {
       "ticker": "ITUB4",
-      "last_candle_date": "2026-12-11",
-      "candle_count": 1731,
-      "close": 38.8,
-      "mm20": 40.6815,
-      "mm50": 43.1734,
-      "mm200": 42.28909999999999,
-      "rsi14": 37.59809653313117,
-      "volume": 19095300,
-      "volume_average_previous_20": 27692340.0,
-      "volume_relative": 0.6895516955230219,
+      "last_candle_date": "2026-12-15",
+      "candle_count": 1733,
+      "close": 38.07,
+      "mm20": 40.32350000000001,
+      "mm50": 42.933,
+      "mm200": 42.19384999999998,
+      "rsi14": 34.593600666914455,
+      "volume": 11143200,
+      "volume_average_previous_20": 27270280.0,
+      "volume_relative": 0.4086206668945093,
       "recent_support_reference": 38.28,
       "recent_resistance_reference": 44.8,
-      "data_fresh_for_collection_day": true,
-      "expected_session_date": "2026-12-11",
-      "classification": "SEM_CONFIRMACAO",
-      "technical_score": 0,
+      "data_fresh_for_collection_day": false,
+      "expected_session_date": "2026-12-14",
+      "classification": "NAO_CLASSIFICAR",
+      "technical_score": null,
       "technical_reasons": [
-        "Preço abaixo ou igual à MM20 (+0)",
-        "MM20 abaixo ou igual à MM50 (+0)",
-        "Histograma MACD não positivo (+0)",
-        "RSI fora da faixa de pontuação (+0)",
-        "Volume relativo abaixo de 1 ou indisponível (+0)"
+        "Dados não validados: ranking bloqueado"
       ],
       "warnings": [
-        "Candle do último pregão esperado, embora a coleta tenha ocorrido em outra data."
+        "Último candle: 2026-12-15; pregão esperado: 2026-12-14. Não classificar sem conferir atualização."
       ],
       "macd": {
-        "line": -0.877911609965885,
-        "signal": -0.6782126214686434,
-        "histogram": -0.19969898849724166
+        "line": -1.011155988959409,
+        "signal": -0.7877423095807836,
+        "histogram": -0.22341367937862544
       }
     },
     "BBAS3": {
       "ticker": "BBAS3",
-      "last_candle_date": "2026-12-11",
-      "candle_count": 1731,
-      "close": 15.3,
+      "last_candle_date": "2026-12-15",
+      "candle_count": 1733,
+      "close": 14.98,
       "mm20": 15.4335,
-      "mm50": 18.7322,
-      "mm200": 20.90514999999999,
-      "rsi14": 41.44636023716061,
-      "volume": 39972600,
-      "volume_average_previous_20": 62920690.0,
-      "volume_relative": 0.6352854681027814,
+      "mm50": 18.411400000000004,
+      "mm200": 20.781099999999988,
+      "rsi14": 39.468318749633916,
+      "volume": 11128100,
+      "volume_average_previous_20": 54446375.0,
+      "volume_relative": 0.20438642609356453,
       "recent_support_reference": 14.02,
       "recent_resistance_reference": 18.6,
-      "data_fresh_for_collection_day": true,
-      "expected_session_date": "2026-12-11",
-      "classification": "SEM_CONFIRMACAO",
-      "technical_score": 3,
+      "data_fresh_for_collection_day": false,
+      "expected_session_date": "2026-12-14",
+      "classification": "NAO_CLASSIFICAR",
+      "technical_score": null,
       "technical_reasons": [
-        "Preço abaixo ou igual à MM20 (+0)",
-        "MM20 abaixo ou igual à MM50 (+0)",
-        "Histograma MACD positivo (+2)",
-        "RSI entre 40 e 50 (+1)",
-        "Volume relativo abaixo de 1 ou indisponível (+0)"
+        "Dados não validados: ranking bloqueado"
       ],
       "warnings": [
-        "Candle do último pregão esperado, embora a coleta tenha ocorrido em outra data."
+        "Último candle: 2026-12-15; pregão esperado: 2026-12-14. Não classificar sem conferir atualização."
       ],
       "macd": {
-        "line": -0.6345271089969415,
-        "signal": -0.830147653823379,
-        "histogram": 0.19562054482643743
+        "line": -0.643240674202346,
+        "signal": -0.7622583713245208,
+        "histogram": 0.1190176971221748
       }
     },
     "BBDC4": {
       "ticker": "BBDC4",
-      "last_candle_date": "2026-12-11",
-      "candle_count": 1731,
-      "close": 13.77,
-      "mm20": 14.476000000000003,
-      "mm50": 16.5758,
-      "mm200": 17.9466,
-      "rsi14": 37.28973571848535,
-      "volume": 38285400,
-      "volume_average_previous_20": 61445705.0,
-      "volume_relative": 0.62307690993211,
-      "recent_support_reference": 13.58,
+      "last_candle_date": "2026-12-15",
+      "candle_count": 1733,
+      "close": 13.59,
+      "mm20": 14.398500000000002,
+      "mm50": 16.378200000000003,
+      "mm200": 17.87185,
+      "rsi14": 35.815549760352,
+      "volume": 10888900,
+      "volume_average_previous_20": 60225695.0,
+      "volume_relative": 0.1808015665074517,
+      "recent_support_reference": 13.57,
       "recent_resistance_reference": 16.9,
-      "data_fresh_for_collection_day": true,
-      "expected_session_date": "2026-12-11",
-      "classification": "SEM_CONFIRMACAO",
-      "technical_score": 2,
+      "data_fresh_for_collection_day": false,
+      "expected_session_date": "2026-12-14",
+      "classification": "NAO_CLASSIFICAR",
+      "technical_score": null,
       "technical_reasons": [
-        "Preço abaixo ou igual à MM20 (+0)",
-        "MM20 abaixo ou igual à MM50 (+0)",
-        "Histograma MACD positivo (+2)",
-        "RSI fora da faixa de pontuação (+0)",
-        "Volume relativo abaixo de 1 ou indisponível (+0)"
+        "Dados não validados: ranking bloqueado"
       ],
       "warnings": [
-        "Candle do último pregão esperado, embora a coleta tenha ocorrido em outra data."
+        "Último candle: 2026-12-15; pregão esperado: 2026-12-14. Não classificar sem conferir atualização."
       ],
       "macd": {
-        "line": -0.5253799551054357,
-        "signal": -0.5399226570330068,
-        "histogram": 0.014542701927571122
+        "line": -0.5529593030741022,
+        "signal": -0.5430898088414766,
+        "histogram": -0.00986949423262562
       }
     }
   },
-  "ranking": [
-    {
-      "ticker": "PETR4",
-      "score": 4,
-      "classification": "SEM_CONFIRMACAO"
-    },
-    {
-      "ticker": "BBAS3",
-      "score": 3,
-      "classification": "SEM_CONFIRMACAO"
-    },
-    {
-      "ticker": "VALE3",
-      "score": 3,
-      "classification": "SEM_CONFIRMACAO"
-    },
-    {
-      "ticker": "BBDC4",
-      "score": 2,
-      "classification": "SEM_CONFIRMACAO"
-    },
-    {
-      "ticker": "BOVA11",
-      "score": 0,
-      "classification": "SEM_CONFIRMACAO"
-    },
-    {
-      "ticker": "ITUB4",
-      "score": 0,
-      "classification": "SEM_CONFIRMACAO"
-    }
-  ]
+  "ranking": []
 }
