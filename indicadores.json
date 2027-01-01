@@ -1,7 +1,7 @@
 {
   "source": "B3_COTAHIST_ajustado_quantidade_mais_brapi",
-  "collected_at_utc": "2026-12-31T03:43:27.486759+00:00",
-  "generated_at_utc": "2026-12-31T03:43:33.704077+00:00",
+  "collected_at_utc": "2027-01-01T03:49:51.909993+00:00",
+  "generated_at_utc": "2027-01-01T03:49:59.233324+00:00",
   "method": "close sem ajuste; MM simples; RSI Wilder; MACD EMA 12/26/9; volume relativo vs 20 pregões anteriores",
   "assets": {
     "PETR4": {
@@ -18,19 +18,16 @@
       "volume_relative": 0.45071652055364864,
       "recent_support_reference": 38.73,
       "recent_resistance_reference": 42.68,
-      "data_fresh_for_collection_day": true,
-      "expected_session_date": "2026-12-30",
-      "classification": "SEM_CONFIRMACAO",
-      "technical_score": 5,
+      "data_fresh_for_collection_day": false,
+      "expected_session_date": null,
+      "classification": "NAO_CLASSIFICAR",
+      "technical_score": null,
       "technical_reasons": [
-        "Preço acima da MM20 (+2)",
-        "MM20 abaixo ou igual à MM50 (+0)",
-        "Histograma MACD positivo (+2)",
-        "RSI entre 40 e 50 (+1)",
-        "Volume relativo abaixo de 1 ou indisponível (+0)"
+        "Dados não validados: ranking bloqueado"
       ],
       "warnings": [
-        "Candle do último pregão esperado, embora a coleta tenha ocorrido em outra data."
+        "Calendário B3 não cadastrado para o ano 2027; confirmar calendário oficial da B3",
+        "Último candle: 2026-12-30; pregão esperado: indeterminado. Não classificar sem conferir atualização."
       ],
       "macd": {
         "line": -0.7947445936011661,
@@ -52,19 +49,16 @@
       "volume_relative": 0.6839895497090427,
       "recent_support_reference": 54.19,
       "recent_resistance_reference": 58.99,
-      "data_fresh_for_collection_day": true,
-      "expected_session_date": "2026-12-30",
-      "classification": "SEM_CONFIRMACAO",
-      "technical_score": 2,
+      "data_fresh_for_collection_day": false,
+      "expected_session_date": null,
+      "classification": "NAO_CLASSIFICAR",
+      "technical_score": null,
       "technical_reasons": [
-        "Preço abaixo ou igual à MM20 (+0)",
-        "MM20 abaixo ou igual à MM50 (+0)",
-        "Histograma MACD positivo (+2)",
-        "RSI fora da faixa de pontuação (+0)",
-        "Volume relativo abaixo de 1 ou indisponível (+0)"
+        "Dados não validados: ranking bloqueado"
       ],
       "warnings": [
-        "Candle do último pregão esperado, embora a coleta tenha ocorrido em outra data."
+        "Calendário B3 não cadastrado para o ano 2027; confirmar calendário oficial da B3",
+        "Último candle: 2026-12-30; pregão esperado: indeterminado. Não classificar sem conferir atualização."
       ],
       "macd": {
         "line": -1.5325061173851893,
@@ -86,19 +80,16 @@
       "volume_relative": 0.8492067708543398,
       "recent_support_reference": 159.95,
       "recent_resistance_reference": 176.5,
-      "data_fresh_for_collection_day": true,
-      "expected_session_date": "2026-12-30",
-      "classification": "SEM_CONFIRMACAO",
-      "technical_score": 5,
+      "data_fresh_for_collection_day": false,
+      "expected_session_date": null,
+      "classification": "NAO_CLASSIFICAR",
+      "technical_score": null,
       "technical_reasons": [
-        "Preço acima da MM20 (+2)",
-        "MM20 abaixo ou igual à MM50 (+0)",
-        "Histograma MACD positivo (+2)",
-        "RSI entre 40 e 50 (+1)",
-        "Volume relativo abaixo de 1 ou indisponível (+0)"
+        "Dados não validados: ranking bloqueado"
       ],
       "warnings": [
-        "Candle do último pregão esperado, embora a coleta tenha ocorrido em outra data."
+        "Calendário B3 não cadastrado para o ano 2027; confirmar calendário oficial da B3",
+        "Último candle: 2026-12-30; pregão esperado: indeterminado. Não classificar sem conferir atualização."
       ],
       "macd": {
         "line": -1.569533917636619,
@@ -120,19 +111,16 @@
       "volume_relative": 0.49195177632620896,
       "recent_support_reference": 37.39,
       "recent_resistance_reference": 44.14,
-      "data_fresh_for_collection_day": true,
-      "expected_session_date": "2026-12-30",
-      "classification": "SEM_CONFIRMACAO",
-      "technical_score": 5,
+      "data_fresh_for_collection_day": false,
+      "expected_session_date": null,
+      "classification": "NAO_CLASSIFICAR",
+      "technical_score": null,
       "technical_reasons": [
-        "Preço acima da MM20 (+2)",
-        "MM20 abaixo ou igual à MM50 (+0)",
-        "Histograma MACD positivo (+2)",
-        "RSI entre 40 e 50 (+1)",
-        "Volume relativo abaixo de 1 ou indisponível (+0)"
+        "Dados não validados: ranking bloqueado"
       ],
       "warnings": [
-        "Candle do último pregão esperado, embora a coleta tenha ocorrido em outra data."
+        "Calendário B3 não cadastrado para o ano 2027; confirmar calendário oficial da B3",
+        "Último candle: 2026-12-30; pregão esperado: indeterminado. Não classificar sem conferir atualização."
       ],
       "macd": {
         "line": -0.5722761585040956,
@@ -154,19 +142,16 @@
       "volume_relative": 0.6913864589571573,
       "recent_support_reference": 14.32,
       "recent_resistance_reference": 17.54,
-      "data_fresh_for_collection_day": true,
-      "expected_session_date": "2026-12-30",
-      "classification": "SEM_CONFIRMACAO",
-      "technical_score": 3,
+      "data_fresh_for_collection_day": false,
+      "expected_session_date": null,
+      "classification": "NAO_CLASSIFICAR",
+      "technical_score": null,
       "technical_reasons": [
-        "Preço abaixo ou igual à MM20 (+0)",
-        "MM20 abaixo ou igual à MM50 (+0)",
-        "Histograma MACD positivo (+2)",
-        "RSI entre 40 e 50 (+1)",
-        "Volume relativo abaixo de 1 ou indisponível (+0)"
+        "Dados não validados: ranking bloqueado"
       ],
       "warnings": [
-        "Candle do último pregão esperado, embora a coleta tenha ocorrido em outra data."
+        "Calendário B3 não cadastrado para o ano 2027; confirmar calendário oficial da B3",
+        "Último candle: 2026-12-30; pregão esperado: indeterminado. Não classificar sem conferir atualização."
       ],
       "macd": {
         "line": -0.5375305656723981,
@@ -188,19 +173,16 @@
       "volume_relative": 0.288511628302023,
       "recent_support_reference": 13.49,
       "recent_resistance_reference": 16.19,
-      "data_fresh_for_collection_day": true,
-      "expected_session_date": "2026-12-30",
-      "classification": "SEM_CONFIRMACAO",
-      "technical_score": 3,
+      "data_fresh_for_collection_day": false,
+      "expected_session_date": null,
+      "classification": "NAO_CLASSIFICAR",
+      "technical_score": null,
       "technical_reasons": [
-        "Preço abaixo ou igual à MM20 (+0)",
-        "MM20 abaixo ou igual à MM50 (+0)",
-        "Histograma MACD positivo (+2)",
-        "RSI entre 40 e 50 (+1)",
-        "Volume relativo abaixo de 1 ou indisponível (+0)"
+        "Dados não validados: ranking bloqueado"
       ],
       "warnings": [
-        "Candle do último pregão esperado, embora a coleta tenha ocorrido em outra data."
+        "Calendário B3 não cadastrado para o ano 2027; confirmar calendário oficial da B3",
+        "Último candle: 2026-12-30; pregão esperado: indeterminado. Não classificar sem conferir atualização."
       ],
       "macd": {
         "line": -0.27664294008590495,
@@ -209,36 +191,5 @@
       }
     }
   },
-  "ranking": [
-    {
-      "ticker": "BOVA11",
-      "score": 5,
-      "classification": "SEM_CONFIRMACAO"
-    },
-    {
-      "ticker": "ITUB4",
-      "score": 5,
-      "classification": "SEM_CONFIRMACAO"
-    },
-    {
-      "ticker": "PETR4",
-      "score": 5,
-      "classification": "SEM_CONFIRMACAO"
-    },
-    {
-      "ticker": "BBAS3",
-      "score": 3,
-      "classification": "SEM_CONFIRMACAO"
-    },
-    {
-      "ticker": "BBDC4",
-      "score": 3,
-      "classification": "SEM_CONFIRMACAO"
-    },
-    {
-      "ticker": "VALE3",
-      "score": 2,
-      "classification": "SEM_CONFIRMACAO"
-    }
-  ]
+  "ranking": []
 }
